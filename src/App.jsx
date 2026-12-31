@@ -991,12 +991,11 @@ function FloatingNavDock() {
           className="flex items-center gap-2 pr-2 sm:pr-3 border-r shrink-0"
           style={{ borderColor: THEME.border }}
         >
-          <span
-            className="w-7 h-7 rounded-full flex items-center justify-center text-white"
-            style={{ backgroundColor: THEME.crimson }}
-          >
-            <Activity className="w-3.5 h-3.5" />
-          </span>
+          <img
+            src={`${import.meta.env.BASE_URL}android-chrome-192x192.png`}
+            alt="Logo IndoQuake Live"
+            className="w-7 h-7 rounded-full object-cover shrink-0"
+          />
           <span className="text-sm sm:text-base font-bold tracking-tight text-[#1F1D1A] hidden sm:inline" style={SERIF}>
             IndoQuake Live <span className="text-xs font-sans font-medium text-[#6B655D]">– BMKG Monitor</span>
           </span>
